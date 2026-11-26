@@ -1,0 +1,9 @@
+# Por favor ingresa un mensaje de commit que expl
+
+Psra compilar hacemos 
+	javac -d compilados fuentes/com/iescastelar/*java
+
+POara ejecutar:
+
+	java -cp compilados com.iescastelar.DemoCalculadora
+
